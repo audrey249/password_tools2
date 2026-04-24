@@ -1,0 +1,24 @@
+*Ce script a été développé dans le cadre d’un projet étudiant en Scripting . L’objectif est de fournir un outil interne permettant d’identifier les ports ouverts sur une machine distante, afin de détecter les services exposés et anticiper les vulnérabilités potentielles.
+	Fonctionnement:
+*Le projet est structuré en trois fichiers:
+
+main.py : gère l’interaction avec l’utilisateur.
+
+utils.py : contient les fonctions de validation et parsing des entrées.
+
+scanner.py : implémente la logique de scan des ports via TCP.
+
+*Étapes d’exécution :
+-L’utilisateur saisit une adresse IP et une plage de ports (exemple : 20-100).
+
+-Le programme valide l’IP et la cohérence de la plage de ports.
+
+-Le scanner tente une connexion TCP sur chaque port de la plage.
+
+-Les ports ouverts sont affichés dans une liste lisible.
+
+-Un délai (time.sleep) est ajouté entre chaque tentative pour simuler un scan progressif.
+
+
+
+*Ce projet est destiné uniquement à un usage académique et en environnement contrôlé
