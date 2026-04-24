@@ -1,0 +1,19 @@
+Notre programme est reparti en 4 fichiers. voici ce que fait chaque cfichier:
+
+
+1. Generator.py: dans la fonction gene_mdp, ce fichier génère un mot de pass aléatoire en 12 et 25 caractères. si le mot de pass dépasse 25 caractère elle retourne "Non, mot de pass trop long" si il n'atteint pas 12 caractères elle retourne "Non! mot de pass trop court". Sinon elle génère un mot de p	ass combinant(majuscule, minuscules, ponctuations, caractère spéciaux) au nombre de longueur donnée.
+
+
+
+2.checker.py: la fonction verif_mdp, Verifie si 1. est normal et donner des motifs. elle analyse la complexité de mot de pass automatiquement généré et nous donne son niveau de complexité(Très Fort, Moyen, très Faible). elle rejette les mots de pass trop évidents.
+
+
+
+3.utils.py: la saisir_longr demande à 'utilisateur d'entrer la taille du mot de pass dans l'intervalle 12 et 25.
+
+
+
+4.main.py: Toutes les fonctions 3 trois sont appelés et sont sont exécutées. L'exécution nous donne un menu de trois chois:
+1. Générer un mot de pass
+2.Tester un mot de pass
+3. Quitter
