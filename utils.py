@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import socket
 
 def validate_ip(ip):
@@ -22,3 +23,14 @@ def parse_ports(port_range: str):
             raise ValueError("Plage de ports invalide.")
     except Exception:
         raise ValueError("Format de ports incorrect. Exemple attendu : 20-100")
+=======
+def saisir_longr():
+    while True:
+        try:
+            longr = int(input("Entrez la longueur (8-20) : "))
+            if 8 <= longr <= 20:
+                return longr
+            print("Erreur : doit être entre 8 et 20.")
+        except ValueError:
+            print("Erreur : Entrez un nombre entier.")
+>>>>>>> 1cb5eb43bf471a7e52c2dbd2cf9305d720cee120
